@@ -1,6 +1,9 @@
+# macOS 与 Python 缓存
 .DS_Store
 __pycache__/
 *.pyc
+
+# 构建产物与本地还原的模型
 build/
 dist/
 Resources/MobileNetV2.mlmodel
