@@ -1,4 +1,5 @@
 #!/bin/zsh
+# 从 packages 合并通用版安装包。传入 --check 可跳过 Finder 展示。
 set -eu
 cd "$(dirname "$0")"
 mkdir -p dist
