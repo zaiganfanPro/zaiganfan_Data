@@ -23,6 +23,15 @@ export RENAMEPRO_VLM_MODEL="$HOME/models/mlx/mlx-community--Qwen3-VL-4B-Instruct
 
 在素材库导入同场素材，按机位分目录，进入自动粗剪，设置时长和画幅，点击一键多机位粗剪。目标时长为参考值。发布包不含私人素材、工程缓存或外部大模型。
 
+## 项目导航
+
+- [Resources](Resources/README.md) — 应用图标、中文标签与内置识别模型
+- [Sources](Sources/README.md) — macOS 客户端、剪辑工作区与时间线
+- [Tests](Tests/README.md) — 时间线、音频同步与渲染缓存测试
+- [docs](docs/导读.md) — 历版开发文档与短剧剪辑工作流
+- [packages](packages/README.md) — macOS 安装包与模型分卷
+- [tools](tools/README.md) — 本地语音识别、多机位匹配与自动粗剪
+
 ## 开发
 
 在 macOS 安装 Xcode 命令行工具后运行 `zsh build.sh`。构建脚本自动还原和校验内置模型，输出到 build 和 dist。Sources 为 Swift 客户端，tools 为本地分析脚本，Tests 为测试，docs 保留早期 RenamePro 开发说明。内置 MobileNetV2 的原始作者与授权信息见模型元数据。
