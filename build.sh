@@ -1,7 +1,5 @@
 #!/bin/zsh
-# RenamePro 构建脚本：无需 Xcode，直接用 swiftc 编译为通用二进制（arm64 + x86_64）的 .app。
-# 全部资源（图标、中文标签表、内置 MobileNetV2 模型、可选大模型脚本）打包进 bundle，
-# 可直接拷贝到其他 Mac 的「应用程序」运行；最低支持 macOS 10.15.7，最高支持最新 macOS。
+# 镜序 Studio 构建流程：校验模型、编译 arm64 和 x86_64、合并签名并生成 ZIP。
 set -euo pipefail
 cd "$(dirname "$0")"
 
