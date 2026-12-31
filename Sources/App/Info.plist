@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>镜序 Studio</string>
+	<key>CFBundleExecutable</key>
+	<string>镜序 Studio</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.renampro.app</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>镜序 Studio</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>3.29.0</string>
+	<key>CFBundleVersion</key>
+	<string>40</string>
+    <key>CFBundleDocumentTypes</key>
+    <array><dict>
+      <key>CFBundleTypeName</key><string>镜序剪辑工程</string>
+      <key>CFBundleTypeRole</key><string>Editor</string>
+      <key>CFBundleTypeExtensions</key><array><string>jingxu</string><string>jingxulibrary</string></array>
+    </dict></array>
+    <key>CFBundleIconFile</key>
+	<string>Studio.icns</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>10.15.0</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.video</string>
+	<key>LSMultipleInstancesProhibited</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Copyright © 2026 镜序 Studio. 全部本地处理。</string>
+	<key>NSSupportsAutomaticTermination</key>
+	<false/>
+	<key>NSSupportsSuddenTermination</key>
+	<false/>
+</dict>
+</plist>
